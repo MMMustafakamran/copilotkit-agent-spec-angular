@@ -109,12 +109,12 @@
    "child": true,
    "docPath": "multimodal-attachments",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
     12
    ],
    "notes": [
-    "Note: the page has no Agent Spec note; the adapter passes only text parts to the model, so the agent may not see the image."
+    "Issue: the Agent Spec backend drops image and document parts (`content_to_text` keeps text only), so the agent never sees the attachment; the page never says so."
    ],
    "links": [],
    "probed": false
@@ -424,7 +424,8 @@
     "Note: `agent.json` is never given; the UI step is the Next.js starter (`pnpm dev`, port 3000)."
    ],
    "links": [],
-   "probed": false
+   "probed": false,
+   "excluded": "Integration with AG-UI page: not filmed or reported (owner decision)"
   },
   {
    "id": "wayflow",
@@ -442,7 +443,8 @@
     "Note: `agent.json` is never given; the UI step is the Next.js starter (`pnpm dev`, port 3000)."
    ],
    "links": [],
-   "probed": false
+   "probed": false,
+   "excluded": "Integration with AG-UI page: not filmed or reported (owner decision)"
   },
   {
    "id": "multi-agent-subagents",
